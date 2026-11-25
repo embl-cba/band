@@ -5,11 +5,8 @@ desktop_containers_dir: /nfs/containers
 c: "{{ desktop_containers_dir }}"
 
 # menu entries, one .desktop file each in /usr/share/applications.
-# icon: a file in files/ (copied to /usr/share/pixmaps) or a theme icon name;
 # category: X-ImageAnalysis, X-DataAccess, X-vEM (own submenus, files/gnome-config.menu)
-# or a standard one (Development, Office, System)
 desktop_launchers:
-  # larger text for screens where the desktop looks too small (band-text-size)
   - {file: band-text-size, name: "Text Size", icon: preferences-desktop-font, category: Utility,
      exec: "/usr/local/bin/band-text-size"}
   - {file: aspera, name: "Aspera Client", icon: aspera.png, category: X-DataAccess,
@@ -30,7 +27,6 @@ desktop_launchers:
      exec: "/bin/singularity run --nv -B /scratch:/scratch {{ c }}/doublecmd"}
   - {file: dlc, name: "DeepLabCut", icon: dlc.png, category: Development,
      exec: "/bin/singularity run --nv -B /scratch:/scratch {{ c }}/dlc"}
-  # no icon of its own on the nodes yet (fi.png was never installed)
   - {file: fi, name: "FishInspector", icon: applications-graphics, category: X-ImageAnalysis,
      exec: "/bin/singularity exec --nv --env AGREE_TO_MATLAB_RUNTIME_LICENSE=yes -B /scratch:/scratch {{ c }}/fishinspector /opt/fishinspector/application/run_FishInspector.sh /opt/fishinspector/R2024a"}
   - {file: fiji, name: "Fiji", icon: fiji.png, category: X-ImageAnalysis,
@@ -71,9 +67,6 @@ desktop_launchers:
      exec: "/bin/singularity run --nv -B /scratch:/scratch {{ c }}/volseg-terminal"}
   - {file: xnd, name: "XNAT Desktop", icon: xnd.png, category: X-DataAccess,
      exec: "/bin/singularity run {{ c }}/xnat-desktop"}
-
-# launchers no longer offered; removed from /usr/share/applications
-desktop_launchers_removed: []
 
 # helper scripts in /usr/local/bin (templates/<name>.j2)
 desktop_scripts:

@@ -38,8 +38,9 @@
 # apps: apptainer (runs the containers in /nfs/containers), java and standard
 # tools, rclone and nextflow (binaries on the share in /nfs/local/bin,
 # installed if missing, linked into /usr/local/bin), the GNOME desktop
-# settings (dconf: screensaver, logout, background), the application menu
-# and the launchers
+# settings (dconf: screensaver, logout, background), BAND Agent (local AI
+# model on the desktop's GPU, role local_ai), the application menu and the
+# launchers
 - hosts: 'DesktopNodes'
   become: yes
   tags: apps
@@ -47,4 +48,5 @@
     - { role: common }
     - { role: rclone }
     - { role: nextflow, tags: nextflow }
+    - { role: local_ai, tags: local_ai }
     - { role: customize_desktop }
