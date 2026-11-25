@@ -46,3 +46,31 @@
     group: root
     mode: '0644'
   become: yes
+
+# BAND's defaults for every pipeline (Slurm, Apptainer); nf.sh includes them
+# from each user's ~/.nextflow/config
+- name: Nextflow defaults folder
+  file:
+    path: /usr/local/share/nextflow
+    state: directory
+    mode: '0755'
+  become: yes
+
+- name: Nextflow defaults
+  copy:
+    src: band.config
+    dest: /usr/local/share/nextflow/band.config
+    owner: root
+    group: root
+    mode: '0644'
+  become: yes
+
+# extra settings for grp-cba/nextflow-pipelines (its conf/band.config misses /scratch)
+- name: Nextflow settings for grp-cba/nextflow-pipelines
+  copy:
+    src: nextflow-pipelines-band.config
+    dest: /usr/local/share/nextflow/nextflow-pipelines-band.config
+    owner: root
+    group: root
+    mode: '0644'
+  become: yes

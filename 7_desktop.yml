@@ -46,5 +46,5 @@
   roles:
     - { role: common }
     - { role: rclone }
-    - { role: nextflow }
+    - { role: nextflow, tags: nextflow }
     - { role: customize_desktop }
