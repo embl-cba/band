@@ -40,7 +40,7 @@ portal_web_replacements:
     regexp: '&lt;=80G RAM'
     replace: '&lt;=40G RAM'
   # desktop sizes: the release's six plus common screens (4K, ultrawide,
-  # 16:10, laptops at 100/125%); the default stays 1900x900
+  # 16:10, laptops at 100/125%)
   - name: desktop resolutions
     regexp: 'resolutions:\[`2560x1440`,`1920x1200`,`1920x1080`,`1900x900`,`1280x778`,`1024x768`\]'
     replace: 'resolutions:[`3840x2160`,`3440x1440`,`2560x1600`,`2560x1440`,`2560x1080`,`1920x1200`,`1920x1080`,`1900x900`,`1680x1050`,`1600x900`,`1536x864`,`1440x900`,`1366x768`,`1280x800`,`1280x778`,`1024x768`]'
