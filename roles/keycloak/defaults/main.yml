@@ -2,7 +2,7 @@
 # Keycloak (realm "eosc") for the portal, behind the reverse proxy, with
 # PostgreSQL, both in docker. Public URL https://<host of site_keycloak_realm_url>/auth,
 # so the issuer and the redirect URIs registered at Google and LS AAI stay the same.
-keycloak_version: "26.8.1"
+keycloak_version: "26.8.3"
 keycloak_postgres_image: "postgres:17.11-bookworm"
 keycloak_maven_image_tag: "3.9.9-eclipse-temurin-21"
 
