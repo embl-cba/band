@@ -5,7 +5,7 @@
 
  - denbi Tuebingen node:
 https://bandv1.denbi.uni-tuebingen.de/
- - Eurobioimaging service:
+ - Eurobioimaging instance at CESNET:
 https://band.vm.fedcloud.eu
  - Vlaams Instituut voor Biotechnologie (VIB) in Flanders, Belgium
 
