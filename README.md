@@ -5,6 +5,8 @@
 
  - denbi Tuebingen node:
 https://bandv1.denbi.uni-tuebingen.de/
+ - CESNET instance:
+https://band.vm.fedcloud.eu
  - Vlaams Instituut voor Biotechnologie (VIB) in Flanders, Belgium
 
 ## Training materials ##
